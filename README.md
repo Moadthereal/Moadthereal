@@ -1,4 +1,4 @@
-# makio
+# Majnaou
 
 1337 student in Morocco building strong foundations in C & Linux.  
 Currently focused on AI engineering: APIs, AI agents, and FastAPI.
