@@ -1,16 +1,27 @@
-## Hi there 👋
+# makio
 
-<!--
-**Moadthereal/Moadthereal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+1337 student in Morocco building strong foundations in C & Linux.  
+Currently focused on AI engineering: APIs, AI agents, and FastAPI.
 
-Here are some ideas to get you started:
+## About
+- 1337 student (Common Core)
+- Interested in backend systems, APIs, and AI agents
+- Goal: become an AI engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 1337 Common Core
+My Common Core projects and progress:
+
+➡️ [1337-common-core](https://github.com/Moadthereal/1337-common-core)
+
+## Personal Projects
+My personal builds and experiments:
+
+➡️ [personal-projects](https://github.com/Moadthereal/personal-projects)
+
+## Skills
+- C
+- Linux
+- Git
+- FastAPI
+- APIs
+- AI Agents
