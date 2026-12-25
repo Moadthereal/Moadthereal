@@ -22,6 +22,6 @@ My personal builds and experiments:
 - C
 - Linux
 - Git
-- FastAPI
+- Python / FastAPI
 - APIs
 - AI Agents
